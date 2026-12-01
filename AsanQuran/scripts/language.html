@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ur"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Naskh+Arabic:wght@400;500;600;700&amp;family=Noto+Nastaliq+Urdu:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+            scroll-behavior: smooth;
+        }
+        .language-card-active {
+            border-color: #092db2;
+            background-color: #f2f3f7;
+        }
+        .custom-radio:checked {
+            background-color: #092db2;
+            border-color: #092db2;
+        }
+        /* Custom scrollbar for clean academic feel */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dee0ff;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#e1e2e6",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#f8f9fd",
+                      "background": "#f8f9fd",
+                      "primary-fixed": "#dee0ff",
+                      "on-error-container": "#93000a",
+                      "surface": "#f8f9fd",
+                      "error-container": "#ffdad6",
+                      "inverse-on-surface": "#eff1f5",
+                      "surface-container-high": "#e7e8ec",
+                      "on-primary-fixed-variant": "#1735b8",
+                      "text-primary": "#111827",
+                      "outline": "#757685",
+                      "on-surface-variant": "#444654",
+                      "background-dark": "#101114",
+                      "on-primary-container": "#c3cbff",
+                      "on-tertiary-fixed": "#360f00",
+                      "on-secondary-container": "#007148",
+                      "text-secondary": "#4B5563",
+                      "primary": "#092db2",
+                      "surface-variant": "#e1e2e6",
+                      "secondary-fixed": "#7efaba",
+                      "on-background": "#191c1f",
+                      "tertiary-fixed-dim": "#ffb597",
+                      "outline-variant": "#c5c5d6",
+                      "on-secondary-fixed": "#002112",
+                      "secondary-container": "#7bf7b7",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#7d2d00",
+                      "error": "#ba1a1a",
+                      "on-surface": "#191c1f",
+                      "primary-fixed-dim": "#bac3ff",
+                      "tertiary-container": "#993800",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed": "#00105b",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#ffbfa6",
+                      "surface-tint": "#3851d0",
+                      "inverse-primary": "#bac3ff",
+                      "surface-dim": "#d9dade",
+                      "surface-dark": "#1C1D22",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-low": "#f2f3f7",
+                      "tertiary-fixed": "#ffdbcd",
+                      "tertiary": "#732800",
+                      "surface-light": "#FFFFFF",
+                      "secondary-fixed-dim": "#60dd9f",
+                      "inverse-surface": "#2e3134",
+                      "primary-container": "#2f49c9",
+                      "on-secondary-fixed-variant": "#005233",
+                      "surface-container": "#edeef2",
+                      "secondary": "#006c45"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-side": "16px",
+                      "nav-bar-height": "72px",
+                      "gap-section": "16px",
+                      "gap-item": "12px",
+                      "app-bar-height": "56px",
+                      "tap-target-min": "48px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "urdu-translation": ["Noto Nastaliq Urdu"],
+                      "ui-headline": ["Inter"],
+                      "ui-label-sm": ["Inter"],
+                      "ui-body": ["Inter"],
+                      "quran-arabic-lg": ["Noto Naskh Arabic"],
+                      "urdu-translation-lg": ["Noto Nastaliq Urdu"],
+                      "quran-arabic": ["Noto Naskh Arabic"]
+              },
+              "fontSize": {
+                      "urdu-translation": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "ui-headline": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "ui-label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "ui-body": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "quran-arabic-lg": ["34px", {"lineHeight": "64px", "fontWeight": "400"}],
+                      "urdu-translation-lg": ["26px", {"lineHeight": "46px", "fontWeight": "400"}],
+                      "quran-arabic": ["24px", {"lineHeight": "46px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-ui-body text-on-surface min-h-screen flex flex-col items-center">
+<!-- Content Canvas -->
+<main class="w-full max-w-md px-margin-side pt-16 pb-32 flex-grow overflow-y-auto">
+<!-- Animated Background Ornament -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-40">
+
+</div>
+<div class="relative z-10 space-y-10">
+<!-- Title & Subtitle Section -->
+<header class="text-center space-y-4">
+<h1 class="font-ui-headline text-ui-headline text-primary tracking-tight">
+                    Choose Language / زبان منتخب کریں
+                </h1>
+<p class="font-ui-body text-ui-body text-text-secondary">
+                    You can change this later in Settings.
+                </p>
+</header>
+<!-- Language Cards Container -->
+<div class="space-y-gap-section" id="language-selection-group">
+<!-- Urdu Card (Urdu First/Active) -->
+<label class="language-card group relative block p-5 rounded-xl bg-surface-container-low border-2 border-transparent transition-all duration-300 hover:bg-surface-container shadow-sm cursor-pointer active:scale-[0.98] language-card-active" for="lang-ur" id="card-ur">
+<div class="flex items-start justify-between">
+<div class="flex-grow text-right" dir="rtl">
+<span class="block font-urdu-translation text-ui-headline text-primary mb-1">اردو</span>
+<p class="font-urdu-translation text-urdu-translation text-on-surface-variant leading-relaxed">
+                                تمام تعریفیں اللہ ہی کے لیے ہیں جو تمام جہانوں کا رب ہے۔
+                            </p>
+</div>
+<input checked="" class="custom-radio mt-1 h-5 w-5 text-primary border-outline-variant focus:ring-primary focus:ring-offset-2 transition-colors ml-4 order-last" id="lang-ur" name="language" onchange="updateSelection('ur')" type="radio" value="ur"/>
+</div>
+</label>
+<!-- Arabic Card -->
+<label class="language-card group relative block p-5 rounded-xl bg-surface-container-low border-2 border-transparent transition-all duration-300 hover:bg-surface-container shadow-sm cursor-pointer active:scale-[0.98]" for="lang-ar" id="card-ar">
+<div class="flex items-start justify-between">
+<div class="flex-grow text-right" dir="rtl">
+<span class="block font-quran-arabic text-ui-headline text-primary mb-1">العربية</span>
+<p class="font-quran-arabic text-quran-arabic text-on-surface-variant leading-relaxed">
+                                الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+                            </p>
+</div>
+<input class="custom-radio mt-1 h-5 w-5 text-primary border-outline-variant focus:ring-primary focus:ring-offset-2 transition-colors ml-4 order-last" id="lang-ar" name="language" onchange="updateSelection('ar')" type="radio" value="ar"/>
+</div>
+</label>
+<!-- English Card -->
+<label class="language-card group relative block p-5 rounded-xl bg-surface-container-low border-2 border-transparent transition-all duration-300 hover:bg-surface-container shadow-sm cursor-pointer active:scale-[0.98]" for="lang-en" id="card-en">
+<div class="flex items-start justify-between">
+<div class="flex-grow text-left" dir="ltr">
+<span class="block font-ui-headline text-ui-headline text-primary mb-1">English</span>
+<p class="font-ui-body text-ui-body text-on-surface-variant leading-relaxed">
+                                All praise is due to Allah, the Lord of all the worlds.
+                            </p>
+</div>
+<input class="custom-radio mt-1 h-5 w-5 text-primary border-outline-variant focus:ring-primary focus:ring-offset-2 transition-colors mr-4" id="lang-en" name="language" onchange="updateSelection('en')" type="radio" value="en"/>
+</div>
+</label>
+</div>
+</div>
+</main>
+<!-- Fixed Footer Action -->
+<footer class="fixed bottom-0 left-0 right-0 p-margin-side bg-surface-light/80 backdrop-blur-md z-40 flex justify-center pb-8 pt-4">
+<button class="w-full max-w-md h-tap-target-min bg-primary text-on-primary font-ui-headline text-ui-body rounded-xl shadow-lg active:scale-95 transition-all duration-200 flex items-center justify-center gap-2 group">
+<span>Continue / جاری رکھیں</span>
+<span class="material-symbols-outlined text-[20px] transform group-hover:translate-x-[-4px] transition-transform" dir="ltr">arrow_forward</span>
+</button>
+</footer>
+<script>
+        function updateSelection(lang) {
+            // Remove active classes from all cards
+            document.querySelectorAll('.language-card').forEach(card => {
+                card.classList.remove('language-card-active');
+            });
+            
+            // Add active class to selected card
+            const selectedCard = document.getElementById('card-' + lang);
+            if (selectedCard) {
+                selectedCard.classList.add('language-card-active');
+            }
+
+            // Haptic feedback simulation
+            if (window.navigator.vibrate) {
+                window.navigator.vibrate(10);
+            }
+        }
+
+        // Initialize state
+        document.addEventListener('DOMContentLoaded', () => {
+            updateSelection('ur');
+        });
+    </script>
+</body></html>

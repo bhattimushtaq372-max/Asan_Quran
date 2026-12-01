@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Aasan Tarjuma-e-Quran Design System — colour tokens.
+  Source: claude.ai/design project e38d4f5e · tokens/colors.css
+  Legacy names (primary, background, surface …) ko hataya nahi gaya — unki values
+  design system par re-point ki gayi hain taake maujooda layouts na tootein.
+-->
+<resources>
+
+    <!-- ============ base: parchment neutrals (warm, paper-derived) ============ -->
+    <color name="paper_0">#FFFDF8</color>
+    <color name="paper_1">#FBF7EF</color>
+    <color name="paper_2">#F5EFE3</color>
+    <color name="paper_3">#EDE4D3</color>
+    <color name="paper_4">#DFD3BC</color>
+
+    <color name="ink_1">#1B1A16</color>
+    <color name="ink_2">#3A362E</color>
+    <color name="ink_3">#6B6455</color>
+    <color name="ink_4">#9A9283</color>
+    <color name="ink_5">#C4BBA9</color>
+
+    <!-- ============ base: mihrab green (primary) ============ -->
+    <color name="green_50">#EDF4F0</color>
+    <color name="green_100">#D4E6DC</color>
+    <color name="green_200">#A9CDBB</color>
+    <color name="green_300">#6FAE93</color>
+    <color name="green_400">#3F8E6E</color>
+    <color name="green_500">#1E7A57</color>
+    <color name="green_600">#165A41</color>
+    <color name="green_700">#10402F</color>
+    <color name="green_800">#0B2E24</color>
+    <color name="green_900">#06201A</color>
+
+    <!-- ============ base: gilt gold (accent, illumination) ============ -->
+    <color name="gold_50">#FBF3DF</color>
+    <color name="gold_100">#F2E1B4</color>
+    <color name="gold_200">#E5C879</color>
+    <color name="gold_300">#D8A93F</color>
+    <color name="gold_400">#B8862B</color>
+    <color name="gold_500">#8E651E</color>
+    <color name="gold_600">#5E4213</color>
+
+    <!-- ============ base: semantic hues ============ -->
+    <color name="amber_500">#B45309</color>
+    <color name="amber_100">#FCEBD4</color>
+    <color name="rose_500">#A33A2B</color>
+    <color name="rose_100">#F7DFDA</color>
+    <color name="teal_500">#1E6F7A</color>
+    <color name="teal_100">#D9EDF0</color>
+
+    <!-- ============ semantic: surfaces ============ -->
+    <color name="surface_page">@color/paper_1</color>
+    <color name="surface_card">@color/paper_0</color>
+    <color name="surface_sunken">@color/paper_2</color>
+    <color name="surface_inverse">@color/green_800</color>
+    <color name="surface_accent_soft">@color/green_50</color>
+    <color name="surface_gold_soft">@color/gold_50</color>
+    <color name="surface_overlay">#8C0B2E24</color>
+
+    <!-- ============ semantic: text ============ -->
+    <color name="text_body">@color/ink_2</color>
+    <color name="text_strong">@color/ink_1</color>
+    <color name="text_muted">@color/ink_3</color>
+    <color name="text_faint">@color/ink_4</color>
+    <color name="text_on_dark">@color/paper_1</color>
+    <color name="text_on_dark_muted">#A8FBF7EF</color>
+    <color name="text_link">@color/green_500</color>
+    <color name="text_link_hover">@color/green_600</color>
+    <color name="text_arabic">@color/ink_1</color>
+    <color name="text_urdu">@color/ink_2</color>
+    <color name="text_gold">@color/gold_400</color>
+
+    <!-- ============ semantic: lines ============ -->
+    <color name="border_hairline">#1A1B1A16</color>
+    <color name="border_default">@color/paper_3</color>
+    <color name="border_strong">@color/paper_4</color>
+    <color name="border_accent">@color/green_200</color>
+    <color name="border_gold">@color/gold_200</color>
+    <color name="focus_ring">#611E7A57</color>
+
+    <!-- ============ semantic: interactive ============ -->
+    <color name="action_primary">@color/green_500</color>
+    <color name="action_primary_hover">@color/green_600</color>
+    <color name="action_primary_press">@color/green_700</color>
+    <color name="action_secondary">@color/paper_2</color>
+    <color name="action_secondary_hover">@color/paper_3</color>
+    <color name="action_gold">@color/gold_300</color>
+    <color name="action_gold_hover">@color/gold_400</color>
+    <color name="action_disabled_bg">@color/paper_3</color>
+    <color name="action_disabled_text">@color/ink_4</color>
+
+    <!-- ============ semantic: status ============ -->
+    <color name="status_success_fg">@color/green_500</color>
+    <color name="status_success_bg">@color/green_50</color>
+    <color name="status_warning_fg">@color/amber_500</color>
+    <color name="status_warning_bg">@color/amber_100</color>
+    <color name="status_danger_fg">@color/rose_500</color>
+    <color name="status_danger_bg">@color/rose_100</color>
+    <color name="status_info_fg">@color/teal_500</color>
+    <color name="status_info_bg">@color/teal_100</color>
+
+    <!-- ============ semantic: reading-specific ============ -->
+    <color name="ayah_marker_fg">@color/gold_400</color>
+    <color name="ayah_marker_bg">@color/gold_50</color>
+    <color name="ayah_highlight">#2ED8A93F</color>
+    <color name="ayah_divider">#141B1A16</color>
+    <color name="tafsir_rule">@color/gold_200</color>
+
+    <!-- ==================================================================== -->
+    <!-- Legacy aliases — ab design system par mapped                         -->
+    <!-- ==================================================================== -->
+    <color name="primary">@color/green_500</color>
+    <color name="on_primary">@color/paper_1</color>
+    <color name="primary_container">@color/green_600</color>
+    <color name="on_primary_container">@color/green_50</color>
+    <color name="primary_fixed">@color/green_100</color>
+    <color name="primary_fixed_dim">@color/green_200</color>
+
+    <color name="secondary">@color/green_400</color>
+    <color name="on_secondary">@color/paper_1</color>
+    <color name="secondary_container">@color/green_100</color>
+    <color name="on_secondary_container">@color/green_600</color>
+
+    <color name="tertiary">@color/gold_500</color>
+    <color name="on_tertiary">@color/paper_1</color>
+    <color name="tertiary_container">@color/gold_400</color>
+    <color name="on_tertiary_container">@color/gold_50</color>
+    <color name="tertiary_fixed_dim">@color/gold_200</color>
+
+    <color name="background">@color/paper_1</color>
+    <color name="on_background">@color/ink_1</color>
+    <color name="surface">@color/paper_1</color>
+    <color name="on_surface">@color/ink_1</color>
+    <color name="on_surface_variant">@color/ink_3</color>
+    <color name="surface_light">@color/paper_0</color>
+    <color name="surface_container">@color/paper_2</color>
+    <color name="surface_container_low">@color/paper_1</color>
+    <color name="surface_container_high">@color/paper_3</color>
+    <color name="surface_container_highest">@color/paper_4</color>
+    <color name="surface_container_lowest">@color/paper_0</color>
+    <color name="surface_variant">@color/paper_3</color>
+
+    <color name="outline">@color/ink_4</color>
+    <color name="outline_variant">@color/paper_4</color>
+    <color name="text_primary">@color/ink_1</color>
+    <color name="text_secondary">@color/ink_3</color>
+
+    <color name="error">@color/rose_500</color>
+    <color name="on_error">@color/paper_1</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="scrim">@color/surface_overlay</color>
+    <color name="green_quick_action">@color/green_400</color>
+
+    <color name="icon_blue">@color/teal_500</color>
+    <color name="icon_orange">@color/amber_500</color>
+    <color name="icon_red">@color/rose_500</color>
+    <color name="icon_green">@color/green_500</color>
+
+    <color name="orange">@color/amber_500</color>
+    <color name="green">@color/green_500</color>
+
+    <!-- Gilt accents (splash / premium / ornaments) -->
+    <color name="gold">@color/gold_300</color>
+    <color name="gold_light">@color/gold_200</color>
+    <color name="gold_soft">#33D8A93F</color>
+    <color name="halo_soft">#26FFFFFF</color>
+    <color name="halo_softer">#14FFFFFF</color>
+</resources>

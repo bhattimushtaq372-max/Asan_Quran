@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "get_screen",
+    "arguments": {
+      "projectId": "5840301077944910653",
+      "screenId": "31e60fa2c21f41e895c1b8e4cc8ed905"
+    }
+  }
+}

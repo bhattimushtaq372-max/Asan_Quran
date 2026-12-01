@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">آسان قرآن</string>
+
+    <!-- Splash -->
+
+    <!-- Language -->
+
+    <!-- Onboarding -->
+
+    <!-- Premium -->
+
+    <!-- Home -->
+
+    <!-- Bottom nav -->
+    <string name="nav_home">ہوم</string>
+    <string name="nav_quran">قرآن</string>
+    <string name="nav_library">لائبریری</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <!-- Quran -->
+
+    <!-- Library -->
+
+    <!-- Settings -->
+
+    <!-- Content metadata -->
+
+    <!-- Premium details -->
+    <string name="bookmarks">بک مارکس</string>
+
+
+
+    <!-- Offline index: Ruku / Manzil / Sajda / Quick Jump -->
+
+    <!-- Share ayah options -->
+    <string name="share_ayah_title">آیت شیئر کریں</string>
+
+    <!-- Fonts -->
+
+    <string name="settings">ترتیبات</string>
+
+    <!-- Theme mode segmented control -->
+
+    <!-- Font names -->
+
+    <!-- Font size preview captions + sample text -->
+
+    <!-- Section headers -->
+
+    <!-- Reading mode -->
+
+    <!-- Settings tab (fragment_setting) -->
+
+    <!-- Font options -->
+
+    <!-- Tafsir -->
+
+    <!-- Quran index entry titles -->
+
+    <!-- Settings dashboard -->
+
+    <!-- Toasts -->
+    <string name="toast_ayah_not_downloaded">یہ آیت منتخب قاری کے لیے آف لائن ڈاؤن لوڈ نہیں ہے</string>
+    <string name="toast_audio_load_failed">آڈیو لوڈ نہیں ہو سکی</string>
+
+    <!-- Reading preview samples -->
+
+    <!-- Audio repeat -->
+
+    <!-- Notes -->
+
+    <!-- ==== Design system · reader app kit ==== -->
+    <string name="atq_greeting">السلام علیکم</string>
+    <string name="atq_home_title">جہاں چھوڑا تھا وہیں سے جاری رکھیں</string>
+    <string name="atq_notifications">اطلاعات</string>
+    <string name="atq_resume_reading">مطالعہ جاری رکھیں</string>
+    <string name="atq_khatm_progress">ختم قرآن کی پیش رفت</string>
+    <string name="atq_juz_caption">%1$d / 30 پارے</string>
+    <string name="atq_day_streak">دن مسلسل</string>
+    <string name="atq_this_month">اس مہینے</string>
+    <string name="atq_on_track">سلسلہ جاری ہے</string>
+    <string name="atq_quick_surah">سورۃ</string>
+    <string name="atq_quick_juz">پارہ</string>
+    <string name="atq_quick_saved">محفوظ</string>
+    <string name="atq_ayah_of_the_day">آج کی آیت</string>
+    <string name="atq_share">شیئر کریں</string>
+    <string name="atq_save">محفوظ کریں</string>
+
+    <!-- Index screen -->
+    <string name="atq_quran_title">قرآن مجید</string>
+    <string name="atq_search_placeholder">سورۃ، آیت یا لفظ تلاش کریں</string>
+    <string name="atq_filter_all">سب</string>
+    <string name="atq_filter_makki">مکی</string>
+    <string name="atq_filter_madani">مدنی</string>
+    <string name="atq_filter_downloaded">ڈاؤن لوڈ شدہ</string>
+    <string name="atq_tab_surah">سورۃ</string>
+    <string name="atq_tab_juz">پارہ</string>
+    <string name="atq_tab_bookmarks">بک مارکس</string>
+    <string name="atq_search_empty">اس تلاش سے کچھ نہیں ملا۔ سورۃ کا نام یا آیت کا حوالہ جیسے 2:255 آزمائیں۔</string>
+
+    <!-- Reader screen -->
+    <string name="atq_reading_settings">مطالعے کی ترتیبات</string>
+    <string name="atq_offline_audio">آف لائن آڈیو</string>
+    <string name="atq_offline_audio_none">ڈاؤن لوڈ نہیں ہے</string>
+    <string name="atq_wifi_only">صرف وائی فائی پر</string>
+    <string name="atq_wifi_only_desc">ڈاؤن لوڈ وائی فائی آنے کا انتظار کریں گے۔</string>
+    <string name="atq_downloads_summary">%2$d میں سے %1$d سورتیں ڈاؤن لوڈ ہیں</string>
+    <string name="atq_ayah_count">%1$d آیات</string>
+    <string name="atq_download_start">تلاوت ڈاؤن لوڈ کریں</string>
+    <string name="atq_download_cancel">ڈاؤن لوڈ منسوخ کریں</string>
+    <string name="atq_download_delete">ڈاؤن لوڈ حذف کریں</string>
+    <string name="atq_download_ready">آف لائن دستیاب</string>
+    <string name="atq_download_queued">وائی فائی کا انتظار…</string>
+    <string name="atq_download_progress">ڈاؤن لوڈ ہو رہا ہے — %1$d%%</string>
+    <string name="atq_download_channel">آڈیو ڈاؤن لوڈ</string>
+    <string name="atq_download_notif_title">تلاوت ڈاؤن لوڈ ہو رہی ہے</string>
+    <string name="atq_download_notif_text">%1$s — %3$d میں سے %2$d آیات</string>
+    <string name="atq_exit_title">آسان قرآن بند کریں؟</string>
+    <string name="atq_exit_message">آپ کے بک مارکس، پڑھائی کی پیش رفت اور تسلسل سب محفوظ ہو چکے ہیں۔</string>
+    <string name="atq_exit_confirm">بند کریں</string>
+    <string name="atq_exit_stay">پڑھتے رہیں</string>
+    <string name="atq_search_title">تلاش</string>
+    <string name="atq_search_placeholder_full">لفظ، موضوع یا 2:255</string>
+    <string name="atq_search_clear">تلاش صاف کریں</string>
+    <string name="atq_scope_translation">ترجمہ</string>
+    <string name="atq_scope_arabic">عربی</string>
+    <string name="atq_scope_tafsir">تفسیری نوٹ</string>
+    <string name="atq_search_recent">حالیہ</string>
+    <string name="atq_search_topics">موضوع کے اعتبار سے</string>
+    <string name="atq_search_jump">حوالے پر جائیں</string>
+    <string name="atq_search_jump_hint">سورت اور آیت کا نمبر لکھیں، وہ آیت براہِ راست کھل جائے گی۔</string>
+    <string name="atq_searching">تلاش جاری ہے…</string>
+    <string name="atq_search_count">%2$s میں %1$d نتائج</string>
+    <string name="atq_search_capped">%2$s میں پہلے %1$d نتائج</string>
+    <string name="atq_search_none">اس تلاش سے کچھ نہیں ملا۔ ایک لفظ، کوئی موضوع، یا 2:255 جیسا آیت کا حوالہ آزمائیں۔</string>
+    <string name="atq_topic_sabr">صبر</string>
+    <string name="atq_topic_shukr">شکر</string>
+    <string name="atq_topic_rizq">رزق</string>
+    <string name="atq_topic_tawbah">توبہ</string>
+    <string name="atq_topic_rahman">رحمٰن</string>
+    <string name="atq_topic_aasani">آسانی</string>
+    <string name="atq_text_size">تحریر کا سائز</string>
+    <string name="atq_text_smaller">تحریر چھوٹی کریں</string>
+    <string name="atq_text_larger">تحریر بڑی کریں</string>
+    <string name="atq_reciter">قاری</string>
+    <string name="atq_urdu_translation">اردو ترجمہ</string>
+    <string name="atq_urdu_translation_desc">آسان ترجمہ قرآن</string>
+    <string name="atq_tafsir_notes">تفسیری نوٹس</string>
+    <string name="atq_tafsir_notes_desc">ہر آیت کے نیچے حواشی</string>
+    <string name="atq_night_mode">نائٹ موڈ</string>
+    <string name="atq_night_mode_desc">گرم تاریک کاغذ</string>
+    <string name="atq_done">مکمل</string>
+
+    <!-- Reading actions -->
+    <string name="atq_play">چلائیں</string>
+    <string name="atq_pause">روکیں</string>
+    <string name="atq_bookmark_ayah">آیت محفوظ کریں</string>
+    <string name="atq_share_ayah">آیت شیئر کریں</string>
+    <string name="atq_previous_ayah">پچھلی آیت</string>
+    <string name="atq_next_ayah">اگلی آیت</string>
+    <string name="atq_stop_recitation">تلاوت بند کریں</string>
+    <string name="atq_back">واپس</string>
+    <string name="atq_bookmark_surah">سورۃ محفوظ کریں</string>
+    <string name="atq_ayahs_suffix">آیات</string>
+
+    <!-- Bookmarks -->
+    <string name="atq_open">کھولیں</string>
+    <string name="atq_note">نوٹ</string>
+    <string name="atq_delete">حذف کریں</string>
+    <string name="atq_bookmarks_search">بک مارک، نوٹ یا ٹیگ تلاش کریں</string>
+    <string name="atq_bookmarks_empty">ابھی کوئی آیت محفوظ نہیں۔ مطالعے کے دوران بک مارک کا نشان دبا کر محفوظ کریں۔</string>
+    <string name="atq_bookmarks_no_match">اس تلاش سے کچھ نہیں ملا۔</string>
+    <string name="atq_filter_notes">نوٹس</string>
+    <string name="atq_filter_ayahs">آیات</string>
+    <string name="atq_filter_surahs">سورتیں</string>
+    <string name="atq_note_editor_title">نوٹ</string>
+    <string name="atq_note_placeholder">اس آیت کے بارے میں اپنا نوٹ لکھیں</string>
+    <string name="atq_cancel">منسوخ</string>
+    <string name="atq_share_subject">%1$s · %2$s</string>
+
+    <!-- Settings screen -->
+    <string name="atq_settings_title">ترتیبات</string>
+    <string name="atq_app_language">ایپ کی زبان</string>
+    <string name="atq_translation">ترجمہ</string>
+    <string name="atq_section_reading">مطالعہ</string>
+    <string name="atq_keep_awake">اسکرین جاگتی رکھیں</string>
+    <string name="atq_night_mode_sunset">غروب کے بعد گرم تاریک کاغذ</string>
+    <string name="atq_daily_target">روزانہ ہدف</string>
+    <string name="atq_section_progress">آپ کی پیش رفت</string>
+    <string name="atq_notif_primer_title">تلاوت کے کنٹرول دکھائیں؟</string>
+    <string name="atq_notif_primer_body">اطلاع کی مدد سے آپ ایپ بند ہونے پر بھی تلاوت روک، آگے بڑھا یا بند کر سکتے ہیں۔ صرف اسی کام کے لیے — کوئی یاد دہانی یا کچھ اور نہیں۔</string>
+    <string name="atq_notif_primer_allow">کنٹرول دکھائیں</string>
+    <string name="atq_notif_primer_deny">ابھی نہیں</string>
+    <string name="atq_target_5">5 منٹ</string>
+    <string name="atq_target_10">10 منٹ</string>
+    <string name="atq_target_juz">1 پارہ</string>
+    <string name="atq_para_number">پارہ %1$d</string>
+    <string name="atq_ayah_number">آیت %1$d</string>
+    <string name="atq_para_starts">%1$s %2$d سے شروع</string>
+    <string name="atq_streak_badge">%1$d دن مسلسل</string>
+    <string name="atq_support_project">اس منصوبے کی مدد کریں</string>
+    <string name="atq_version_line">آسان ترجمہ قرآن · v%1$s</string>
+
+    <!-- Bottom tab bar -->
+    <string name="atq_tab_home">ہوم</string>
+    <string name="atq_tab_read">مطالعہ</string>
+    <string name="atq_tab_search">تلاش</string>
+    <string name="atq_tab_settings">ترتیبات</string>
+</resources>
